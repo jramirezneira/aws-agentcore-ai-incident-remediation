@@ -5,6 +5,16 @@
 
 ---
 
+## ⚡Overview & Problem Solved:
+Managing production incidents—especially during off-hours—generates high operational costs from downtime periods, alert fatigue, and extended Mean Time to Resolution (MTTR). Traditional monitoring tools only alert when something breaks, while pure generative AI chatbots lack the integration and safety guardrails to act on production infrastructure.
+
+---
+
+## 🧠 How It Works (The Core Principle):
+This solution implements an event-driven, serverless AIOps pipeline powered by Amazon Bedrock AgentCore and the Model Context Protocol (MCP), governed by one strict rule: AI for reasoning and diagnosis; deterministic software for execution and validation.
+
+---
+
 ## ⚡ The Core Principle
 
 > **AI for reasoning and diagnosis. Deterministic software for execution and validation.**
