@@ -5,11 +5,11 @@
 
 ---
 
-> 🚨 **Imagine you are a CTO.** It’s 3:00 AM and a data job fails due to a catalog schema mismatch, or a microservice crashes from an Out-Of-Memory error, leaving your application hanging.
-> 
-> **What if, instead of waking up the on-call engineer, an AI agent could resolve the incident automatically?**
-> 
-> This MVP, built with **Amazon Bedrock AgentCore**, explores that exact possibility—turning AI into the brain of an automated remediation pipeline integrated 100% natively into AWS.
+🚨 **Imagine you are a CTO.** It’s 3:00 AM and a data job fails due to a catalog schema mismatch, or a microservice crashes from an Out-Of-Memory error, leaving your application hanging.
+ 
+**What if, instead of waking up the on-call engineer, an AI agent could resolve the incident automatically?**
+ 
+This MVP, built with **Amazon Bedrock AgentCore**, explores that exact possibility—turning AI into the brain of an automated remediation pipeline integrated 100% natively into AWS.
 
 ---
 
@@ -18,7 +18,7 @@ Managing production incidents—especially during off-hours—generates high ope
 
 ---
 
-## 🧠 How It Works (The Core Principle):
+## 🧠 How It Works:
 This solution implements an event-driven, serverless AIOps pipeline powered by Amazon Bedrock AgentCore and the Model Context Protocol (MCP), governed by one strict rule: AI for reasoning and diagnosis; deterministic software for execution and validation.
 
 ---
